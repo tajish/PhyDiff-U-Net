@@ -155,9 +155,9 @@ Google Colab is recommended for running the training notebook, which uses Colab-
 
 ## Training
 
-Open [`notebooks/Unet_Wavelet_SIRST(1).ipynb`](notebooks/Unet_Wavelet_SIRST%281%29.ipynb) in Google Colab. Configure the image and mask dataset locations used by the notebook, then run the training cells. The notebook instantiates `UnetBlocks(2)` and saves the selected model state dictionary to `my_checkpoint.pth`.
+Open [`notebooks/Unet_Wavelet_SIRST(1).ipynb`](notebooks/PhyDiff_Unet.ipynb) in Google Colab. Configure the image and mask dataset locations used by the notebook, then run the training cells. The notebook instantiates `UnetBlocks(2)` and saves the selected model state dictionary to `my_checkpoint.pth`.
 
-The notebook and manuscript differ in some training details, including FRE noise initialization, heteroscedastic loss sampling, and dataset splitting. These differences are recorded in [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md); the underlying model and training cells have not been modified.
+The notebook and manuscript differ in some training details, including FRE noise initialization, heteroscedastic loss sampling, and dataset splitting. These differences are recorded in [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md), the underlying model and training cells have not been modified.
 
 ## Inference
 
