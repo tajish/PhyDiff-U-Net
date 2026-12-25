@@ -2,7 +2,7 @@
 
 **A Physics-Informed Diffusion-Inspired Transformer for Infrared Small-Target Segmentation**
 
-[**Manuscript**](paper/Elsevier_Small_Object%285%29.pdf) · [**Training notebook**](notebooks/Unet_Wavelet_SIRST%281%29.ipynb) · [**Evaluation and visualization notebook**](notebooks/Experiements_3D%281%29.ipynb)
+[**Manuscript**](paper/Elsevier_Small_Object%285%29.pdf) · [**Training notebook**](notebooks/PhyDiff_Unet.ipynb) · [**Evaluation and visualization notebook**](notebooks/Experiements_3D%281%29.ipynb)
 
 ## Overview
 
